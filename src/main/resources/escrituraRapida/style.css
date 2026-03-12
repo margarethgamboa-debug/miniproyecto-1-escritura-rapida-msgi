@@ -1,0 +1,102 @@
+/* Paleta de colores: Fondos oscuros, acentos púrpuras y azules fríos */
+.root {
+    -bg-dark: #1a1b26;
+    -bg-secondary: #24283b;
+    -accent-purple: #bb9af7;
+    -accent-blue: #7aa2f7;
+    -accent-green: #9ece6a;
+    -accent-red: #f7768e;
+    -text-main: #c0caf5;
+    -text-dim: #565f89;
+}
+
+.main-container {
+    -fx-background-color: -bg-dark;
+    -fx-border-color: -accent-blue;
+    -fx-border-width: 2;
+    -fx-border-radius: 15;
+    /* Simulación de relieve barroco con sombras */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.8), 20, 0, 0, 0);
+}
+
+/* Marco ornamental para la palabra */
+.word-frame {
+    -fx-background-color: -bg-secondary;
+    -fx-border-color: -accent-purple;
+    -fx-border-width: 4 1 4 1; /* Bordes superior e inferior más gruesos */
+    -fx-border-radius: 50;
+    -fx-background-radius: 50;
+    -fx-padding: 20;
+}
+
+.main-word {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 58px;
+    -fx-text-fill: -accent-purple;
+    -fx-effect: dropshadow(three-pass-box, rgba(187, 154, 247, 0.8), 15, 0, 0, 0);
+}
+
+.label-large {
+    -fx-font-family: "Georgia";
+    -fx-font-size: 32px;
+    -fx-text-fill: -text-main;
+}
+
+.label-small, .label-hint {
+    -fx-font-family: "Verdana";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -accent-blue;
+    -fx-letter-spacing: 2px;
+}
+
+/* Estilo personalizado para el TextField */
+.custom-text-field {
+    -fx-background-color: #16161e;
+    -fx-text-fill: white;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 22px;
+    -fx-border-color: -accent-blue;
+    -fx-border-radius: 5;
+    -fx-prompt-text-fill: -text-dim;
+}
+
+.custom-text-field:focused {
+    -fx-border-color: -accent-green;
+    -fx-effect: dropshadow(three-pass-box, -accent-green, 10, 0, 0, 0);
+}
+
+/* Barra de progreso con estilo "frio" */
+.progress-bar .track {
+    -fx-background-color: #24283b;
+    -fx-background-radius: 10;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, -accent-blue, -accent-red);
+    -fx-background-radius: 10;
+}
+
+.feedback-text {
+    -fx-font-family: "Georgia";
+    -fx-font-style: italic;
+    -fx-text-fill: -text-dim;
+}
+
+
+.custom-button {
+    -fx-background-color: #7aa2f7;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 4 12 4 12;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.custom-button:hover {
+    -fx-background-color: #bb9af7;
+}
+
+.custom-button:pressed {
+    -fx-background-color: #24283b;
+}
